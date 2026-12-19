@@ -1,0 +1,1 @@
+Se evalúan solicitudes por origen durante 60 segundos. La regla base bloquea si hay al menos cinco solicitudes a rutas sensibles inexistentes o más de treinta solicitudes totales. Exactamente treinta por sí solas no activan la regla.

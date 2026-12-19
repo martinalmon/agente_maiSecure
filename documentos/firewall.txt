@@ -1,0 +1,1 @@
+El firewall es simulado. Los bloqueos temporales se registran en SQLite. Una respuesta 404 indica que el recurso no se encontró y por sí sola no demuestra una intrusión. Ante evidencia ambigua se solicita revisión humana.

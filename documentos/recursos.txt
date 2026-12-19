@@ -1,0 +1,1 @@
+Los recursos estáticos como imágenes y CSS pueden producir cuarenta solicitudes legítimas con respuesta 200. El volumen aislado genera falsos positivos. Conviene revisar tipo de recurso, historial y código HTTP antes de decidir.
