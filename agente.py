@@ -15,7 +15,7 @@ CASOS = [
 
 
 def regla(tipo, cantidad, codigo):
-    return "bloquear" if (tipo == "sensible" and codigo == 404 and cantidad >= 5) or cantidad > 30 else "permitir"
+    return "bloquear" if (tipo == "sensible" and codigo == 404 and cantidad >= 5) or cantidad >= 30 else "permitir"
 
 
 def elegir(estado, opciones):
