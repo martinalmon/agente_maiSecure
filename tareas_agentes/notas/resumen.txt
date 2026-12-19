@@ -1,0 +1,5 @@
+Un error HTTP 404 indica que el servidor no encuentra el recurso solicitado.
+Este error se produce cuando una URL es incorrecta o el recurso ha sido eliminado.
+Se llama comúnmente "página no encontrada" y puede deberse a una URL mal escrita.
+Aunque el código 404 indica ausencia, no especifica si es temporal o permanente.
+[local: lote2.txt#1] [web: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404]
