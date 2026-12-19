@@ -37,3 +37,30 @@ python -m unittest test_mai.Pruebas.test_limite
 ~~~
 
 El caso contiene exactamente 30 solicitudes públicas exitosas en 60 segundos. La prueba espera permitir. En la función regla de agente.py cambia `cantidad >= 30` por `cantidad > 30`. Conserva el umbral inclusivo de cinco rutas sensibles. Repite ambos comandos y ejecuta la suite completa. El bloqueo debe desaparecer y las siete pruebas deben pasar. Guarda la corrección en ensayo antes de volver a main.
+
+## Prácticas individuales del 18 de diciembre
+
+Los programas de las guías se encuentran en [tareas_agentes](tareas_agentes). Los tres ZIP de [entregas](entregas) incluyen cada reporte como reporte.pdf. Para reproducir el trabajo desde GitHub usa la carpeta común porque las tareas 2 y 3 importan módulos de las anteriores.
+
+~~~powershell
+cd tareas_agentes
+python -m pip install -r requirements.txt
+ollama pull qwen3:4b-instruct-2507-q4_K_M
+ollama pull qwen3-embedding:0.6b
+python t1_01_chat.py
+python t1_02_sistema.py
+python t1_03_memoria.py
+python t1_04_web.py
+python t2_01_sin_contexto.py
+python t2_02_embeddings.py
+python t2_03_similitud.py
+python t2_04_recuperar.py
+python t2_05_rag.py
+python t3_asistente.py
+python t3_evaluar.py
+python -m unittest -v
+~~~
+
+En el chat usa salir para terminar. Cambia CON_MEMORIA o USAR_WEB al comparar. El índice se genera en el paso 02 y debe reconstruirse tras editar los documentos. La variante Instruct utiliza 4B parámetros y evita las respuestas truncadas observadas con la plantilla de qwen3:4b. El simulador de la raíz sigue usando Qwen3 8B.
+
+El buscador ddgs realiza consultas externas. Usa datos ficticios y revisa cada escritura. Las pruebas incluyen una preferencia simulada. Para repetirlas sin alterar la evidencia trabaja sobre una copia, con una carpeta notas vacía y sin los archivos de bitácora y memoria. Crea repaso.txt con la clave Ámbar antes de la evaluación. Las notas existentes se protegen contra sobrescritura. Evita publicar información privada en tus propias trazas.
